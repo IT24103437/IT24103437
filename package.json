@@ -1,0 +1,13 @@
+{
+  "name": "github-profile",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs"
+  },
+  "devDependencies": {
+    "fontkit": "^3.0.0",
+    "sharp": "^0.35.6",
+    "subset-font": "^2.10.0"
+  }
+}
